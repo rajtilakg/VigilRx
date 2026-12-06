@@ -1,0 +1,9 @@
+{
+  "name": "VigilRx Pharmacovigilance",
+  "short_name": "VigilRx",
+  "description": "Indian and global adverse drug reaction reporting and pharmacovigilance signal monitor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#0F766E"
+}

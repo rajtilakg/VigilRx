@@ -1,0 +1,33 @@
+# Secrets & local configs
+backend/.env
+.env
+*.env.local
+
+# Generated databases & downloaded datasets.
+# backend/data/ holds generated files, EXCEPT the bundled SIDER 4.1 release in backend/data/raw/,
+# which must ship (single source of truth for build_knowledge_db.py).
+backend/data/*
+!backend/data/raw/
+backend/data/raw/*
+!backend/data/raw/drug_names.tsv
+!backend/data/raw/meddra_all_se.tsv.gz
+!backend/data/raw/meddra_freq.tsv.gz
+!backend/data/raw/README.md
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db

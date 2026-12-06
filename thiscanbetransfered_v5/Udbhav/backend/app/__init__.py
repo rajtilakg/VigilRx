@@ -1,1 +1,0 @@
-"""VigilRx backend package."""

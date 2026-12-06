@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: udbhav-live-backend
+    name: vigilrx
     runtime: docker
     plan: free
     healthCheckPath: /api/v1/health

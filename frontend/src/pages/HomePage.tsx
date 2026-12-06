@@ -146,8 +146,8 @@ const HACKATHON_ITEMS: { heading: Pair; body: Pair }[] = [
   {
     heading: ['Live backend & lookup engine:', 'लाइव बैकएंड और दवा खोज इंजन:'],
     body: [
-      'Hosted on Render (udbhav-live-backend.onrender.com) running FastAPI with a read-only knowledge.db built at deploy time from the 253,973-row Indian medicines dataset and bundled SIDER 4.1 files.',
-      'Render (udbhav-live-backend.onrender.com) पर FastAPI के साथ होस्ट किया गया है, जिसमें डिप्लॉय के समय 2,53,973 भारतीय दवाओं के डेटासेट और SIDER 4.1 फ़ाइलों से बना रीड-ओनली knowledge.db उपयोग होता है।',
+      'Hosted on Render (vigilrx.onrender.com) running FastAPI with a read-only knowledge.db built at deploy time from the 253,973-row Indian medicines dataset and bundled SIDER 4.1 files.',
+      'Render (vigilrx.onrender.com) पर FastAPI के साथ होस्ट किया गया है, जिसमें डिप्लॉय के समय 2,53,973 भारतीय दवाओं के डेटासेट और SIDER 4.1 फ़ाइलों से बना रीड-ओनली knowledge.db उपयोग होता है।',
     ],
   },
   {

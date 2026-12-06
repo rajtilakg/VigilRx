@@ -2,7 +2,8 @@
 
 **De-identified medicine side-effect checker and pharmacovigilance platform for India.**
 
-Live web app: https://udbhav-live-backend.onrender.com  
+**Live web app:** https://vigilrx.onrender.com  
+**Android APK download:** [Latest GitHub Release](https://github.com/rajtilakg/VigilRx/releases/latest)  
 Available on **Web (React + TypeScript)** and **Android (Capacitor 6 APK)** in **English** and **हिंदी**.
 
 ---
@@ -128,14 +129,16 @@ cd backend
 pytest -q
 ```
 
-**4. Build Android APK (Capacitor 6)**
+**4. Android APK (Prebuilt Release or Build from Source)**
 
-Requires JDK 17 and Android SDK (`ANDROID_HOME`):
+A prebuilt Android APK connected to the live backend (`https://vigilrx.onrender.com`) is available directly on the [GitHub Releases page](https://github.com/rajtilakg/VigilRx/releases/latest).
+
+To build the APK from source (requires JDK 17 and Android SDK / `ANDROID_HOME`):
 
 ```bash
 cd frontend
 # Point VITE_API_BASE_URL to your deployed backend URL
-VITE_API_BASE_URL=https://udbhav-live-backend.onrender.com npm run build
+VITE_API_BASE_URL=https://vigilrx.onrender.com npm run build
 npx cap sync android
 cd android
 ./gradlew assembleDebug

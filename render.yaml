@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: udbhav-live-backend
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: OPENFDA_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: RATE_LIMIT_PER_MIN
+        value: "30"
+      - key: GEMINI_GLOBAL_LIMIT_PER_MIN
+        value: "20"
+      - key: ENABLE_DEMO_CONTROLS
+        value: "false"

@@ -1,0 +1,65 @@
+flowchart LR
+  subgraph C1["1. User Clients and Intake"]
+    WEB["Web App (React 19 + Vite 6 + Tailwind, 286 kB initial JS)"]
+    APK["Android APK (Capacitor 6 Native, 6.1 MB)"]
+    IN["4 Intake Paths: Free Text (EN/Hinglish/Hindi), Voice Note, Strip Camera/Gallery, Structured Lists"]
+    LOCAL["On-Device Only: My Medicines Cabinet and Past Reports (localStorage / Preferences)"]
+    WEB --> IN
+    APK --> IN
+    WEB -.-> LOCAL
+    APK -.-> LOCAL
+  end
+
+  subgraph C2["2. FastAPI Backend and Clinical Safety Core (Render Docker)"]
+    GW["API Gateway (GZip, Proxy-Safe Rate Limit, Immutable Asset Cache)"]
+    subgraph PARSE["Hybrid Multilingual Extraction"]
+      GEM["Primary: Gemini 3.5 / 3.1 Flash Lite (Text, Audio, Strip OCR -> JSON Suggestions)"]
+      OFF["Fallback: Deterministic Local NLP (US-to-UK Spelling, Hindi/Hinglish Aliases, Negation Guard)"]
+    end
+    subgraph RULES["Deterministic Clinical Engine (Zero AI Decisions)"]
+      DR["Drug Resolver (Indian Brand -> INN / USAN, Stem-Guarded Fuzzy Match)"]
+      SN["Symptom Normalizer (Closed MedDRA PT Catalog)"]
+      TR["Safety Triage (Emergency Red Flags, Duplicate Salt, High-Risk Drug Pairs, Past Illness Risks)"]
+    end
+    GW --> GEM
+    GW --> OFF
+    GEM --> DR
+    OFF --> DR
+    GEM --> SN
+    OFF --> SN
+    DR --> TR
+    SN --> TR
+  end
+
+  subgraph C3["3. Grounded Clinical Knowledge Base"]
+    KDB["Read-Only knowledge.db (SQLite + FTS5 + B-Tree): 253,980 India Brands, Curated OTC, SIDER 4.1, MedDRA PTs, WHO INN-USAN"]
+    FDA["US openFDA (Drug Labels, Boxed Warnings, FAERS Counts - Cached)"]
+    RXN["NIH NLM RxNorm (Global Brand Fallback - Cached)"]
+  end
+
+  subgraph C4["4. De-identified Store and Signal Observatory"]
+    PG["Neon Serverless Postgres (LifoQueue Pool): adr_reports, report_drugs, report_salts, report_reactions (Zero PII)"]
+    SIG["Pharmacovigilance Signal Engine (SciPy): PRR/ROR 95% CI, Yates Chi2, WHO Noren IC025, Pair & City Hypergeometric BH-FDR, Stability Tiers, n<5 Suppression"]
+    UI["Safety Trends UI (Tree-Shaken ECharts): Highlights, List, Heatmap, Forest, Volcano, Stats Table, Weekly/City/Age/Sex, 3-Part Signal Dossier"]
+    PG --> SIG --> UI
+  end
+
+  IN -- "HTTPS /api/v1/intake" --> GW
+  TR -- "Safety Receipt + Doctor Summary + JSON/CSV" --> WEB
+  TR -- "De-identified Structured Report (Coarse ISO Week, Age, Optional Sex, City/State)" --> PG
+  DR <--> KDB
+  SN <--> KDB
+  DR -.-> RXN
+  TR <--> KDB
+  TR -.-> FDA
+  KDB -- "Expectedness Labels" --> SIG
+
+  classDef teal fill:#F0FDFA,stroke:#0F766E,stroke-width:1.5px,color:#0F172A
+  classDef slate fill:#F8FAFC,stroke:#475569,stroke-width:1.5px,color:#0F172A
+  classDef amber fill:#FFFBEB,stroke:#B45309,stroke-width:1.5px,color:#0F172A
+  classDef red fill:#FEF2F2,stroke:#B91C1C,stroke-width:1.5px,color:#0F172A
+
+  class WEB,APK,IN,GW,GEM,SIG,UI teal
+  class OFF,DR,SN,KDB,FDA,RXN slate
+  class LOCAL,PG amber
+  class TR red

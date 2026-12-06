@@ -1,0 +1,5126 @@
+{
+  "offline": {
+    "generated_at_utc": "2026-12-06 08:52 UTC",
+    "mode": "offline",
+    "total_scenarios": 50,
+    "summary": {
+      "medicine_resolution_pass": 48,
+      "medicine_resolution_pct": 96.0,
+      "symptom_normalization_pass": 50,
+      "symptom_normalization_pct": 100.0,
+      "report_evaluation_pass": 46,
+      "report_evaluation_pct": 92.0,
+      "end_to_end_pass": 46,
+      "end_to_end_pct": 92.0
+    },
+    "by_category": {
+      "indian_brands_expected": {
+        "total": 8,
+        "pass": 8
+      },
+      "otc_and_spellings": {
+        "total": 6,
+        "pass": 6
+      },
+      "hinglish_multilingual": {
+        "total": 8,
+        "pass": 8
+      },
+      "devanagari_hindi": {
+        "total": 6,
+        "pass": 6
+      },
+      "emergency_red_flags": {
+        "total": 6,
+        "pass": 4
+      },
+      "unexpected_unlisted": {
+        "total": 4,
+        "pass": 4
+      },
+      "interactions_and_duplicates": {
+        "total": 5,
+        "pass": 4
+      },
+      "condition_risks": {
+        "total": 4,
+        "pass": 4
+      },
+      "robustness_negation_typo_guard": {
+        "total": 3,
+        "pass": 2
+      }
+    },
+    "results": [
+      {
+        "id": "S01",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "I took Dolo 650 for fever and had mild nausea an hour later.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Nausea"
+        ],
+        "actual_symptoms": [
+          "Nausea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-FC1C4375F6",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S02",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "Started Augmentin 625 yesterday and now I have loose motions and stomach pain.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "amoxicillin",
+          "clavulanic acid"
+        ],
+        "actual_brands": [
+          "Augmentin 625 Duo Tablet"
+        ],
+        "actual_salts": [
+          "amoxycillin",
+          "clavulanic acid"
+        ],
+        "expected_symptoms": [
+          "Diarrhoea",
+          "Abdominal pain"
+        ],
+        "actual_symptoms": [
+          "Diarrhoea",
+          "Abdominal pain"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-A994FCED17",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "known_uncommon",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S03",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "Taking Glycomet 500 daily for sugar, causing upset stomach and diarrhoea.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "metformin"
+        ],
+        "actual_brands": [
+          "Glycomet Tablet"
+        ],
+        "actual_salts": [
+          "metformin"
+        ],
+        "expected_symptoms": [
+          "Dyspepsia",
+          "Diarrhoea"
+        ],
+        "actual_symptoms": [
+          "Dyspepsia",
+          "Diarrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-8736F870EA",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspepsia",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S04",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "After starting Atorva 20 at night, I have muscle pain in my legs.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "atorvastatin"
+        ],
+        "actual_brands": [
+          "Atorva Tablet"
+        ],
+        "actual_salts": [
+          "atorvastatin"
+        ],
+        "expected_symptoms": [
+          "Myalgia"
+        ],
+        "actual_symptoms": [
+          "Myalgia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-EFF65C80A9",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Myalgia",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S05",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "Stamlo 5 for blood pressure gave me ankle swelling and headache.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "amlodipine"
+        ],
+        "actual_brands": [
+          "Stamlo 5 Tablet"
+        ],
+        "actual_salts": [
+          "amlodipine"
+        ],
+        "expected_symptoms": [
+          "Oedema peripheral",
+          "Headache"
+        ],
+        "actual_symptoms": [
+          "Headache",
+          "Swelling"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-381DDEE048",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Headache",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Swelling",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S06",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "I take Telma 40 in the morning and feel dizziness when standing up.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "telmisartan"
+        ],
+        "actual_brands": [
+          "Telma 40 Tablet"
+        ],
+        "actual_salts": [
+          "telmisartan"
+        ],
+        "expected_symptoms": [
+          "Dizziness"
+        ],
+        "actual_symptoms": [
+          "Dizziness"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-51D79C9664",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dizziness",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S07",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "Pan 40 before breakfast gave me a headache and bloating.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "pantoprazole"
+        ],
+        "actual_brands": [
+          "PAN 40 Tablet"
+        ],
+        "actual_salts": [
+          "pantoprazole"
+        ],
+        "expected_symptoms": [
+          "Headache",
+          "Abdominal distension"
+        ],
+        "actual_symptoms": [
+          "Abdominal distension",
+          "Headache"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-F5B3B7E60D",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Abdominal distension",
+              "patient_verdict": "known_unmeasured",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Headache",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S08",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "Took Azithral 500 for throat infection and got vomiting and diarrhoea.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "azithromycin"
+        ],
+        "actual_brands": [
+          "Azithral 500 Tablet"
+        ],
+        "actual_salts": [
+          "azithromycin"
+        ],
+        "expected_symptoms": [
+          "Vomiting",
+          "Diarrhoea"
+        ],
+        "actual_symptoms": [
+          "Diarrhoea",
+          "Vomiting"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-2A120646EF",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Vomiting",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S09",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "Taking Shelcal 500 tablets every day and now I have constipation.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "calcium carbonate",
+          "colecalciferol"
+        ],
+        "actual_brands": [
+          "Shelcal 500 Tablet"
+        ],
+        "actual_salts": [
+          "calcium carbonate",
+          "colecalciferol"
+        ],
+        "expected_symptoms": [
+          "Constipation"
+        ],
+        "actual_symptoms": [
+          "Constipation"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-B212CC12FA",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Constipation",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S10",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "After Allegra 120 I still have a runny nose and drowsiness.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "fexofenadine"
+        ],
+        "actual_brands": [
+          "Allegra 120mg Tablet"
+        ],
+        "actual_salts": [
+          "fexofenadine"
+        ],
+        "expected_symptoms": [
+          "Rhinorrhoea",
+          "Somnolence"
+        ],
+        "actual_symptoms": [
+          "Somnolence",
+          "Rhinorrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-F03AE01B2E",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Somnolence",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Rhinorrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S11",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "Used Crocin 650 and developed rhinorrhea and sore throat.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Crocin 1000mg Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Rhinorrhoea",
+          "Oropharyngeal pain"
+        ],
+        "actual_symptoms": [
+          "Oropharyngeal pain",
+          "Rhinorrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-D92F06D8BC",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Oropharyngeal pain",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Rhinorrhoea",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S12",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "Chewed Limcee tablet and got acidity and stomach pain.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "ascorbic acid"
+        ],
+        "actual_brands": [
+          "Limcee Chewable Tablet"
+        ],
+        "actual_salts": [
+          "ascorbic acid"
+        ],
+        "expected_symptoms": [
+          "Dyspepsia",
+          "Abdominal pain"
+        ],
+        "actual_symptoms": [
+          "Abdominal pain",
+          "Dyspepsia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-FE2436F58D",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Dyspepsia",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S13",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "Took Digene syrup after dinner and felt nausea and constipation.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "magnesium hydroxide",
+          "simethicone"
+        ],
+        "actual_brands": [
+          "Digene Antacid Gel"
+        ],
+        "actual_salts": [
+          "magnesium hydroxide",
+          "simethicone"
+        ],
+        "expected_symptoms": [
+          "Nausea",
+          "Constipation"
+        ],
+        "actual_symptoms": [
+          "Constipation",
+          "Nausea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-5856B496A3",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Constipation",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "known_unmeasured",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S14",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "Becosules capsule gave me nausea and diarrhea.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "vitamin b complex"
+        ],
+        "actual_brands": [
+          "Becosules Capsule"
+        ],
+        "actual_salts": [
+          "ascorbic acid",
+          "vitamin b complex"
+        ],
+        "expected_symptoms": [
+          "Nausea",
+          "Diarrhoea"
+        ],
+        "actual_symptoms": [
+          "Diarrhoea",
+          "Nausea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-6C1115C03F",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S15",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Dolo 650 lene ke baad sir dard aur ulti ho rahi hai.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Headache",
+          "Vomiting"
+        ],
+        "actual_symptoms": [
+          "Headache",
+          "Vomiting"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-6ACC5EB83B",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Headache",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Vomiting",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S16",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Augmentin 625 khane se pet dard aur dast lag gaye.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "amoxicillin",
+          "clavulanic acid"
+        ],
+        "actual_brands": [
+          "Augmentin 625 Duo Tablet"
+        ],
+        "actual_salts": [
+          "amoxycillin",
+          "clavulanic acid"
+        ],
+        "expected_symptoms": [
+          "Abdominal pain",
+          "Diarrhoea"
+        ],
+        "actual_symptoms": [
+          "Abdominal pain",
+          "Diarrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-BC6ADBD234",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "known_uncommon",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S17",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Azithral 500 ke baad khujli aur daane nikal aaye.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "azithromycin"
+        ],
+        "actual_brands": [
+          "Azithral 500 Tablet"
+        ],
+        "actual_salts": [
+          "azithromycin"
+        ],
+        "expected_symptoms": [
+          "Pruritus",
+          "Rash"
+        ],
+        "actual_symptoms": [
+          "Pruritus",
+          "Rash"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-0E067D1662",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Pruritus",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Rash",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S18",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Cetirizine khane ke baad bahut neend aana aur chakkar aa raha hai.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "cetirizine"
+        ],
+        "actual_brands": [
+          "Cetirizine 10mg Tablet"
+        ],
+        "actual_salts": [
+          "cetirizine"
+        ],
+        "expected_symptoms": [
+          "Somnolence",
+          "Dizziness"
+        ],
+        "actual_symptoms": [
+          "Dizziness",
+          "Somnolence"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-39D7BAED1E",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dizziness",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Somnolence",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S19",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Combiflam lene ke baad naak behna aur gala kharab ho gaya.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Combiflam Tablet"
+        ],
+        "actual_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Rhinorrhoea",
+          "Oropharyngeal pain"
+        ],
+        "actual_symptoms": [
+          "Oropharyngeal pain",
+          "Rhinorrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-4B3054F15C",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Oropharyngeal pain",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Rhinorrhoea",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S20",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Glycomet 500 se bukhar aur kamzori lag rahi hai.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "metformin"
+        ],
+        "actual_brands": [
+          "Glycomet Tablet"
+        ],
+        "actual_salts": [
+          "metformin"
+        ],
+        "expected_symptoms": [
+          "Body temperature increased",
+          "Asthenia"
+        ],
+        "actual_symptoms": [
+          "Asthenia",
+          "Body temperature increased"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-DA350262D6",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Asthenia",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Body temperature increased",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S21",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Stamlo 5 lene se pair mein sujan aur thakan ho rahi hai.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "amlodipine"
+        ],
+        "actual_brands": [
+          "Stamlo 5 Tablet"
+        ],
+        "actual_salts": [
+          "amlodipine"
+        ],
+        "expected_symptoms": [
+          "Oedema",
+          "Fatigue"
+        ],
+        "actual_symptoms": [
+          "Oedema peripheral",
+          "Fatigue"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-91ECF85DBC",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Oedema peripheral",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Fatigue",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S22",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Amoxicillin lene ke baad seene mein dard aur saans lene mein takleef ho rahi hai.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "amoxicillin"
+        ],
+        "actual_brands": [
+          "Amoxicillin"
+        ],
+        "actual_salts": [
+          "amoxycillin"
+        ],
+        "expected_symptoms": [
+          "Chest pain",
+          "Dyspnoea"
+        ],
+        "actual_symptoms": [
+          "Dyspnoea",
+          "Chest pain"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-62E2433F4B",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspnoea",
+              "patient_verdict": "emergency",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "immediate_emergency_care"
+            },
+            {
+              "meddra_pt": "Chest pain",
+              "patient_verdict": "emergency",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "immediate_emergency_care"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S23",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Dolo 650 खाने के बाद चक्कर और उल्टी हो रही है।",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Dizziness",
+          "Vomiting"
+        ],
+        "actual_symptoms": [
+          "Vomiting",
+          "Dizziness"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-39DDBDE165",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Vomiting",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Dizziness",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S24",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Augmentin 625 से पेट दर्द और दस्त हो रहे हैं।",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "amoxicillin",
+          "clavulanic acid"
+        ],
+        "actual_brands": [
+          "Augmentin 625 Duo Tablet"
+        ],
+        "actual_salts": [
+          "amoxycillin",
+          "clavulanic acid"
+        ],
+        "expected_symptoms": [
+          "Abdominal pain",
+          "Diarrhoea"
+        ],
+        "actual_symptoms": [
+          "Abdominal pain",
+          "Diarrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-2D679E67B7",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "known_uncommon",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S25",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Ibuprofen लेने पर नाक बहना और सिर दर्द शुरू हो गया।",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "ibuprofen"
+        ],
+        "actual_brands": [
+          "Ibuprofen"
+        ],
+        "actual_salts": [
+          "ibuprofen"
+        ],
+        "expected_symptoms": [
+          "Rhinorrhoea",
+          "Headache"
+        ],
+        "actual_symptoms": [
+          "Rhinorrhoea",
+          "Headache"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-1E77B628C1",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Rhinorrhoea",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Headache",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S26",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Azithral 500 खाने के बाद खुजली और दाने निकल आए।",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "azithromycin"
+        ],
+        "actual_brands": [
+          "Azithral 500 Tablet"
+        ],
+        "actual_salts": [
+          "azithromycin"
+        ],
+        "expected_symptoms": [
+          "Pruritus",
+          "Rash"
+        ],
+        "actual_symptoms": [
+          "Pruritus",
+          "Rash"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-023C5FF9E4",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Pruritus",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Rash",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S27",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Amlodipine से पैरों में सूजन और कमजोरी हो रही है।",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "amlodipine"
+        ],
+        "actual_brands": [
+          "Amlodipine"
+        ],
+        "actual_salts": [
+          "amlodipine"
+        ],
+        "expected_symptoms": [
+          "Oedema",
+          "Asthenia"
+        ],
+        "actual_symptoms": [
+          "Oedema peripheral",
+          "Asthenia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-34F4FDDDB8",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Oedema peripheral",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Asthenia",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S28",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Amoxicillin खाने के बाद सांस लेने में तकलीफ और बुखार हो गया।",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "amoxicillin"
+        ],
+        "actual_brands": [
+          "Amoxicillin"
+        ],
+        "actual_salts": [
+          "amoxycillin"
+        ],
+        "expected_symptoms": [
+          "Dyspnoea",
+          "Body temperature increased"
+        ],
+        "actual_symptoms": [
+          "Dyspnoea",
+          "Body temperature increased"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-BB2A2004BC",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspnoea",
+              "patient_verdict": "emergency",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "immediate_emergency_care"
+            },
+            {
+              "meddra_pt": "Body temperature increased",
+              "patient_verdict": "known_unmeasured",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S29",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "Took Augmentin 625 and developed throat swelling and trouble breathing within 20 minutes.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "amoxicillin",
+          "clavulanic acid"
+        ],
+        "actual_brands": [
+          "Augmentin 625 Duo Tablet"
+        ],
+        "actual_salts": [
+          "amoxycillin",
+          "clavulanic acid"
+        ],
+        "expected_symptoms": [
+          "Pharyngeal swelling",
+          "Dyspnoea"
+        ],
+        "actual_symptoms": [
+          "Dyspnoea",
+          "Pharyngeal oedema"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-12E21B2AC9",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspnoea",
+              "patient_verdict": "emergency",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "immediate_emergency_care"
+            },
+            {
+              "meddra_pt": "Pharyngeal oedema",
+              "patient_verdict": "emergency",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "immediate_emergency_care"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S30",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "After taking Carbamazepine my skin is peeling with painful blisters and rash.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "carbamazepine"
+        ],
+        "actual_brands": [
+          "Carbamazepine"
+        ],
+        "actual_salts": [
+          "carbamazepine"
+        ],
+        "expected_symptoms": [
+          "Blister",
+          "Rash"
+        ],
+        "actual_symptoms": [
+          "Rash"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-9C700590BB",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Rash",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": false,
+          "overall_pass": false
+        }
+      },
+      {
+        "id": "S31",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "Taking Combiflam for knee pain and today I am vomiting blood with black tarry stools.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Combiflam Tablet"
+        ],
+        "actual_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Haematemesis",
+          "Melaena"
+        ],
+        "actual_symptoms": [
+          "Melaena",
+          "Haematemesis"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-1B92FD4CD3",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Melaena",
+              "patient_verdict": "emergency",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "immediate_emergency_care"
+            },
+            {
+              "meddra_pt": "Haematemesis",
+              "patient_verdict": "emergency",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "immediate_emergency_care"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S32",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "Started Azithral 500 and now I have severe chest pain and fainting.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "azithromycin"
+        ],
+        "actual_brands": [
+          "Azithral 500 Tablet"
+        ],
+        "actual_salts": [
+          "azithromycin"
+        ],
+        "expected_symptoms": [
+          "Chest pain",
+          "Syncope"
+        ],
+        "actual_symptoms": [
+          "Chest pain",
+          "Syncope"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-6BD2DAAC00",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Chest pain",
+              "patient_verdict": "emergency",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "immediate_emergency_care"
+            },
+            {
+              "meddra_pt": "Syncope",
+              "patient_verdict": "emergency",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "immediate_emergency_care"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S33",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "My son took Ciprofloxacin and suddenly had a seizure.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "ciprofloxacin"
+        ],
+        "actual_brands": [
+          "Ciprofloxacin Usp 200mg Infusion"
+        ],
+        "actual_salts": [
+          "ciprofloxacin"
+        ],
+        "expected_symptoms": [
+          "Convulsion"
+        ],
+        "actual_symptoms": [
+          "Convulsion"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-64D093A705",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Convulsion",
+              "patient_verdict": "emergency",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "immediate_emergency_care"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S34",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "After a week of Paracetamol my eyes turned yellow with jaundice and nausea.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Paracetamol Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Jaundice",
+          "Nausea"
+        ],
+        "actual_symptoms": [
+          "Jaundice",
+          "Nausea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-FB1A42F112",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Jaundice",
+              "patient_verdict": "see_doctor",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "prompt_medical_review"
+            },
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": false,
+          "overall_pass": false
+        }
+      },
+      {
+        "id": "S35",
+        "category": "unexpected_unlisted",
+        "language": "en",
+        "description": "Took Paracetamol 500 and noticed ringing in ear.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Paracetamol Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Tinnitus"
+        ],
+        "actual_symptoms": [
+          "Tinnitus"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-F3D9C89D28",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Tinnitus",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S36",
+        "category": "unexpected_unlisted",
+        "language": "en",
+        "description": "After taking Cetirizine I developed blurry eyesight.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "cetirizine"
+        ],
+        "actual_brands": [
+          "Cetirizine 10mg Tablet"
+        ],
+        "actual_salts": [
+          "cetirizine"
+        ],
+        "expected_symptoms": [
+          "Vision blurred"
+        ],
+        "actual_symptoms": [
+          "Vision blurred"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-A108709F64",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Vision blurred",
+              "patient_verdict": "known_uncommon",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S37",
+        "category": "unexpected_unlisted",
+        "language": "en",
+        "description": "Since starting Metformin I have hair loss.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "metformin"
+        ],
+        "actual_brands": [
+          "Metformin"
+        ],
+        "actual_salts": [
+          "metformin"
+        ],
+        "expected_symptoms": [
+          "Alopecia"
+        ],
+        "actual_symptoms": [
+          "Alopecia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-85D569C363",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Alopecia",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S38",
+        "category": "unexpected_unlisted",
+        "language": "en",
+        "description": "Took Dolo 650 and started getting cold sweat.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Cold sweat"
+        ],
+        "actual_symptoms": [
+          "Cold sweat"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-346E7C1E48",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Cold sweat",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S39",
+        "category": "interactions_and_duplicates",
+        "language": "en",
+        "description": "I took both Dolo 650 and Crocin 650 together and now I feel nausea.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet",
+          "Crocin 1000mg Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Nausea"
+        ],
+        "actual_symptoms": [
+          "Nausea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-61A1FEDFD6",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [
+            "paracetamol"
+          ],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S40",
+        "category": "interactions_and_duplicates",
+        "language": "en",
+        "description": "I take Warfarin daily and took Ibuprofen for back pain, now having stomach pain.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "warfarin",
+          "ibuprofen"
+        ],
+        "actual_brands": [
+          "Ibuprofen",
+          "Warfarin"
+        ],
+        "actual_salts": [
+          "ibuprofen",
+          "warfarin"
+        ],
+        "expected_symptoms": [
+          "Abdominal pain"
+        ],
+        "actual_symptoms": [
+          "Abdominal pain"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-C9FA4C8C7A",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [
+            "anticoagulant_nsaid"
+          ],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "known_unmeasured",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S41",
+        "category": "interactions_and_duplicates",
+        "language": "en",
+        "description": "I took Ecosprin 75 and Ibuprofen together and got acidity.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "aspirin",
+          "ibuprofen"
+        ],
+        "actual_brands": [
+          "Ibuprofen",
+          "Ecosprin 75 Tablet"
+        ],
+        "actual_salts": [
+          "aspirin",
+          "ibuprofen"
+        ],
+        "expected_symptoms": [
+          "Dyspepsia"
+        ],
+        "actual_symptoms": [
+          "Dyspepsia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-CF74E3A7F7",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [
+            "aspirin_nsaid"
+          ],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspepsia",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S42",
+        "category": "interactions_and_duplicates",
+        "language": "en",
+        "description": "Taking Ramipril and Spironolactone together and feeling muscle weakness.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "ramipril",
+          "spironolactone"
+        ],
+        "actual_brands": [
+          "Spironolactone",
+          "Ramipril 1.25mg Capsule"
+        ],
+        "actual_salts": [
+          "ramipril",
+          "spironolactone"
+        ],
+        "expected_symptoms": [
+          "Muscular weakness"
+        ],
+        "actual_symptoms": [
+          "Muscular weakness"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-90AAD3C48C",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [
+            "aceiarb_potassium_sparing"
+          ],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Muscular weakness",
+              "patient_verdict": "see_doctor",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S43",
+        "category": "interactions_and_duplicates",
+        "language": "en",
+        "description": "Used Nitroglycerin and Sildenafil on the same evening and got severe dizziness.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "nitroglycerin",
+          "sildenafil"
+        ],
+        "actual_brands": [
+          "Sildenafil"
+        ],
+        "actual_salts": [
+          "sildenafil"
+        ],
+        "expected_symptoms": [
+          "Dizziness"
+        ],
+        "actual_symptoms": [
+          "Dizziness"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-F37CFF6ED0",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dizziness",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": false,
+          "symptom_pass": true,
+          "evaluation_pass": false,
+          "overall_pass": false
+        }
+      },
+      {
+        "id": "S44",
+        "category": "condition_risks",
+        "language": "en",
+        "description": "I have a history of stomach ulcer and took Combiflam, now I have stomach burning.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Combiflam Tablet"
+        ],
+        "actual_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Dyspepsia"
+        ],
+        "actual_symptoms": [
+          "Dyspepsia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-F14E3576D2",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [
+            "nsaid_ulcer"
+          ],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspepsia",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S45",
+        "category": "condition_risks",
+        "language": "en",
+        "description": "I have kidney disease and took Diclofenac, now my ankles have swelling.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "diclofenac"
+        ],
+        "actual_brands": [
+          "Diclofenac Sodium Injection"
+        ],
+        "actual_salts": [
+          "diclofenac"
+        ],
+        "expected_symptoms": [
+          "Oedema"
+        ],
+        "actual_symptoms": [
+          "Swelling"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-89426D40CF",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [
+            "nsaid_kidney"
+          ],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Swelling",
+              "patient_verdict": "known_uncommon",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S46",
+        "category": "condition_risks",
+        "language": "en",
+        "description": "I have liver disease and took Dolo 650, now feeling nausea.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Nausea"
+        ],
+        "actual_symptoms": [
+          "Nausea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-5F04C49F80",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [
+            "paracetamol_liver"
+          ],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S47",
+        "category": "condition_risks",
+        "language": "en",
+        "description": "I have asthma and took Ibuprofen, now I have wheezing and cough.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "ibuprofen"
+        ],
+        "actual_brands": [
+          "Ibuprofen"
+        ],
+        "actual_salts": [
+          "ibuprofen"
+        ],
+        "expected_symptoms": [
+          "Wheezing",
+          "Cough"
+        ],
+        "actual_symptoms": [
+          "Wheezing",
+          "Cough"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-3CAEABC73A",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [
+            "nsaid_asthma"
+          ],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Wheezing",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            },
+            {
+              "meddra_pt": "Cough",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S48",
+        "category": "robustness_negation_typo_guard",
+        "language": "en",
+        "description": "Took Dolo 650, have headache but no fever and no vomiting.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Headache"
+        ],
+        "actual_symptoms": [
+          "Headache"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-0E7254BA88",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Headache",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S49",
+        "category": "robustness_negation_typo_guard",
+        "language": "en",
+        "description": "Took Combiflm for body ache and got stomach pain.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "actual_brands": [],
+        "actual_salts": [],
+        "expected_symptoms": [
+          "Abdominal pain"
+        ],
+        "actual_symptoms": [
+          "Abdominal pain"
+        ],
+        "receipt": {
+          "submitted": false
+        },
+        "checks": {
+          "medicine_pass": false,
+          "symptom_pass": true,
+          "evaluation_pass": false,
+          "overall_pass": false
+        }
+      },
+      {
+        "id": "S50",
+        "category": "robustness_negation_typo_guard",
+        "language": "en",
+        "description": "Took Zyxqcal 500 tablet and felt dizziness.",
+        "mode_used": "deterministic_fallback",
+        "expected_salts": [],
+        "actual_brands": [],
+        "actual_salts": [],
+        "expected_symptoms": [
+          "Dizziness"
+        ],
+        "actual_symptoms": [
+          "Dizziness"
+        ],
+        "receipt": {
+          "submitted": false,
+          "guard_verified": true,
+          "overall_advice": "unresolved_guard_ok"
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      }
+    ]
+  },
+  "live": {
+    "generated_at_utc": "2026-12-06 08:54 UTC",
+    "mode": "live",
+    "total_scenarios": 50,
+    "summary": {
+      "medicine_resolution_pass": 50,
+      "medicine_resolution_pct": 100.0,
+      "symptom_normalization_pass": 48,
+      "symptom_normalization_pct": 96.0,
+      "report_evaluation_pass": 48,
+      "report_evaluation_pct": 96.0,
+      "end_to_end_pass": 46,
+      "end_to_end_pct": 92.0
+    },
+    "by_category": {
+      "indian_brands_expected": {
+        "total": 8,
+        "pass": 8
+      },
+      "otc_and_spellings": {
+        "total": 6,
+        "pass": 5
+      },
+      "hinglish_multilingual": {
+        "total": 8,
+        "pass": 7
+      },
+      "devanagari_hindi": {
+        "total": 6,
+        "pass": 6
+      },
+      "emergency_red_flags": {
+        "total": 6,
+        "pass": 4
+      },
+      "unexpected_unlisted": {
+        "total": 4,
+        "pass": 4
+      },
+      "interactions_and_duplicates": {
+        "total": 5,
+        "pass": 5
+      },
+      "condition_risks": {
+        "total": 4,
+        "pass": 4
+      },
+      "robustness_negation_typo_guard": {
+        "total": 3,
+        "pass": 3
+      }
+    },
+    "results": [
+      {
+        "id": "S01",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "I took Dolo 650 for fever and had mild nausea an hour later.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Nausea"
+        ],
+        "actual_symptoms": [
+          "Nausea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-BC85CADDF9",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S02",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "Started Augmentin 625 yesterday and now I have loose motions and stomach pain.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "amoxicillin",
+          "clavulanic acid"
+        ],
+        "actual_brands": [
+          "Augmentin 625 Duo Tablet"
+        ],
+        "actual_salts": [
+          "amoxycillin",
+          "clavulanic acid"
+        ],
+        "expected_symptoms": [
+          "Diarrhoea",
+          "Abdominal pain"
+        ],
+        "actual_symptoms": [
+          "Diarrhoea",
+          "Abdominal pain"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-8862B2BCD8",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "known_uncommon",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S03",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "Taking Glycomet 500 daily for sugar, causing upset stomach and diarrhoea.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "metformin"
+        ],
+        "actual_brands": [
+          "Glycomet 500 SR Tablet"
+        ],
+        "actual_salts": [
+          "metformin"
+        ],
+        "expected_symptoms": [
+          "Dyspepsia",
+          "Diarrhoea"
+        ],
+        "actual_symptoms": [
+          "Dyspepsia",
+          "Diarrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-25A4F1D840",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspepsia",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S04",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "After starting Atorva 20 at night, I have muscle pain in my legs.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "atorvastatin"
+        ],
+        "actual_brands": [
+          "Atorva 20 Tablet"
+        ],
+        "actual_salts": [
+          "atorvastatin"
+        ],
+        "expected_symptoms": [
+          "Myalgia"
+        ],
+        "actual_symptoms": [
+          "Myalgia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-6D1813C2C7",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Myalgia",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S05",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "Stamlo 5 for blood pressure gave me ankle swelling and headache.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "amlodipine"
+        ],
+        "actual_brands": [
+          "Stamlo 5 Tablet"
+        ],
+        "actual_salts": [
+          "amlodipine"
+        ],
+        "expected_symptoms": [
+          "Oedema peripheral",
+          "Headache"
+        ],
+        "actual_symptoms": [
+          "Oedema",
+          "Headache"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-94B8027158",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Oedema",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Headache",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S06",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "I take Telma 40 in the morning and feel dizziness when standing up.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "telmisartan"
+        ],
+        "actual_brands": [
+          "Telma 40 Tablet"
+        ],
+        "actual_salts": [
+          "telmisartan"
+        ],
+        "expected_symptoms": [
+          "Dizziness"
+        ],
+        "actual_symptoms": [
+          "Dizziness"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-9CA51299BA",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dizziness",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S07",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "Pan 40 before breakfast gave me a headache and bloating.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "pantoprazole"
+        ],
+        "actual_brands": [
+          "PAN 40 Tablet"
+        ],
+        "actual_salts": [
+          "pantoprazole"
+        ],
+        "expected_symptoms": [
+          "Headache",
+          "Abdominal distension"
+        ],
+        "actual_symptoms": [
+          "Headache",
+          "Abdominal distension"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-7DE2A40572",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Headache",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Abdominal distension",
+              "patient_verdict": "known_unmeasured",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S08",
+        "category": "indian_brands_expected",
+        "language": "en",
+        "description": "Took Azithral 500 for throat infection and got vomiting and diarrhoea.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "azithromycin"
+        ],
+        "actual_brands": [
+          "Azithral 500 Tablet"
+        ],
+        "actual_salts": [
+          "azithromycin"
+        ],
+        "expected_symptoms": [
+          "Vomiting",
+          "Diarrhoea"
+        ],
+        "actual_symptoms": [
+          "Vomiting",
+          "Diarrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-F82D74D204",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Vomiting",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S09",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "Taking Shelcal 500 tablets every day and now I have constipation.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "calcium carbonate",
+          "colecalciferol"
+        ],
+        "actual_brands": [
+          "Shelcal 500 Tablet"
+        ],
+        "actual_salts": [
+          "calcium carbonate",
+          "colecalciferol"
+        ],
+        "expected_symptoms": [
+          "Constipation"
+        ],
+        "actual_symptoms": [
+          "Constipation"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-124032ABE6",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Constipation",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S10",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "After Allegra 120 I still have a runny nose and drowsiness.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "fexofenadine"
+        ],
+        "actual_brands": [
+          "Allegra 120mg Tablet"
+        ],
+        "actual_salts": [
+          "fexofenadine"
+        ],
+        "expected_symptoms": [
+          "Rhinorrhoea",
+          "Somnolence"
+        ],
+        "actual_symptoms": [
+          "Somnolence"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-83BD49BF20",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Somnolence",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": false,
+          "evaluation_pass": true,
+          "overall_pass": false
+        }
+      },
+      {
+        "id": "S11",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "Used Crocin 650 and developed rhinorrhea and sore throat.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Crocin 1000mg Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Rhinorrhoea",
+          "Oropharyngeal pain"
+        ],
+        "actual_symptoms": [
+          "Rhinorrhoea",
+          "Oropharyngeal pain"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-2DC68D1CEE",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Rhinorrhoea",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Oropharyngeal pain",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S12",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "Chewed Limcee tablet and got acidity and stomach pain.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "ascorbic acid"
+        ],
+        "actual_brands": [
+          "Limcee Chewable Tablet"
+        ],
+        "actual_salts": [
+          "ascorbic acid"
+        ],
+        "expected_symptoms": [
+          "Dyspepsia",
+          "Abdominal pain"
+        ],
+        "actual_symptoms": [
+          "Dyspepsia",
+          "Abdominal pain"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-9802CC4B13",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspepsia",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S13",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "Took Digene syrup after dinner and felt nausea and constipation.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "magnesium hydroxide",
+          "simethicone"
+        ],
+        "actual_brands": [
+          "Digene Antacid Gel"
+        ],
+        "actual_salts": [
+          "magnesium hydroxide",
+          "simethicone"
+        ],
+        "expected_symptoms": [
+          "Nausea",
+          "Constipation"
+        ],
+        "actual_symptoms": [
+          "Nausea",
+          "Constipation"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-29D5ACB3C3",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "known_unmeasured",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Constipation",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S14",
+        "category": "otc_and_spellings",
+        "language": "en",
+        "description": "Becosules capsule gave me nausea and diarrhea.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "vitamin b complex"
+        ],
+        "actual_brands": [
+          "Becosules Capsule"
+        ],
+        "actual_salts": [
+          "ascorbic acid",
+          "vitamin b complex"
+        ],
+        "expected_symptoms": [
+          "Nausea",
+          "Diarrhoea"
+        ],
+        "actual_symptoms": [
+          "Nausea",
+          "Diarrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-FE9D2F843A",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S15",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Dolo 650 lene ke baad sir dard aur ulti ho rahi hai.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Headache",
+          "Vomiting"
+        ],
+        "actual_symptoms": [
+          "Headache",
+          "Vomiting"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-A61E44B73F",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Headache",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Vomiting",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S16",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Augmentin 625 khane se pet dard aur dast lag gaye.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "amoxicillin",
+          "clavulanic acid"
+        ],
+        "actual_brands": [
+          "Augmentin 625 Duo Tablet"
+        ],
+        "actual_salts": [
+          "amoxycillin",
+          "clavulanic acid"
+        ],
+        "expected_symptoms": [
+          "Abdominal pain",
+          "Diarrhoea"
+        ],
+        "actual_symptoms": [
+          "Abdominal pain",
+          "Diarrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-DE356C811C",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "known_uncommon",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S17",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Azithral 500 ke baad khujli aur daane nikal aaye.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "azithromycin"
+        ],
+        "actual_brands": [
+          "Azithral 500 Tablet"
+        ],
+        "actual_salts": [
+          "azithromycin"
+        ],
+        "expected_symptoms": [
+          "Pruritus",
+          "Rash"
+        ],
+        "actual_symptoms": [
+          "Pruritus",
+          "Rash"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-A19A5F35A9",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Pruritus",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Rash",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S18",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Cetirizine khane ke baad bahut neend aana aur chakkar aa raha hai.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "cetirizine"
+        ],
+        "actual_brands": [
+          "Cetirizine 10mg Tablet"
+        ],
+        "actual_salts": [
+          "cetirizine"
+        ],
+        "expected_symptoms": [
+          "Somnolence",
+          "Dizziness"
+        ],
+        "actual_symptoms": [
+          "Somnolence",
+          "Dizziness"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-84184DC8AB",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Somnolence",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Dizziness",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S19",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Combiflam lene ke baad naak behna aur gala kharab ho gaya.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Combiflam Tablet"
+        ],
+        "actual_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Rhinorrhoea",
+          "Oropharyngeal pain"
+        ],
+        "actual_symptoms": [
+          "Rhinorrhoea",
+          "Oropharyngeal pain"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-B7A8013D4B",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Rhinorrhoea",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Oropharyngeal pain",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S20",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Glycomet 500 se bukhar aur kamzori lag rahi hai.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "metformin"
+        ],
+        "actual_brands": [
+          "Glycomet 500 SR Tablet"
+        ],
+        "actual_salts": [
+          "metformin"
+        ],
+        "expected_symptoms": [
+          "Body temperature increased",
+          "Asthenia"
+        ],
+        "actual_symptoms": [
+          "Asthenia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-CCFBE92A5A",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Asthenia",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": false,
+          "evaluation_pass": true,
+          "overall_pass": false
+        }
+      },
+      {
+        "id": "S21",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Stamlo 5 lene se pair mein sujan aur thakan ho rahi hai.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "amlodipine"
+        ],
+        "actual_brands": [
+          "Stamlo 5 Tablet"
+        ],
+        "actual_salts": [
+          "amlodipine"
+        ],
+        "expected_symptoms": [
+          "Oedema",
+          "Fatigue"
+        ],
+        "actual_symptoms": [
+          "Oedema peripheral",
+          "Fatigue"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-2556FCD4F1",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Oedema peripheral",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Fatigue",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S22",
+        "category": "hinglish_multilingual",
+        "language": "hinglish",
+        "description": "Amoxicillin lene ke baad seene mein dard aur saans lene mein takleef ho rahi hai.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "amoxicillin"
+        ],
+        "actual_brands": [
+          "Amoxicillin"
+        ],
+        "actual_salts": [
+          "amoxycillin"
+        ],
+        "expected_symptoms": [
+          "Chest pain",
+          "Dyspnoea"
+        ],
+        "actual_symptoms": [
+          "Chest pain",
+          "Dyspnoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-9B2B4CF886",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Chest pain",
+              "patient_verdict": "emergency",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "immediate_emergency_care"
+            },
+            {
+              "meddra_pt": "Dyspnoea",
+              "patient_verdict": "emergency",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "immediate_emergency_care"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S23",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Dolo 650 खाने के बाद चक्कर और उल्टी हो रही है।",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Dizziness",
+          "Vomiting"
+        ],
+        "actual_symptoms": [
+          "Dizziness",
+          "Vomiting"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-3CB51EE0B2",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dizziness",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Vomiting",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S24",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Augmentin 625 से पेट दर्द और दस्त हो रहे हैं।",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "amoxicillin",
+          "clavulanic acid"
+        ],
+        "actual_brands": [
+          "Augmentin 625 Duo Tablet"
+        ],
+        "actual_salts": [
+          "amoxycillin",
+          "clavulanic acid"
+        ],
+        "expected_symptoms": [
+          "Abdominal pain",
+          "Diarrhoea"
+        ],
+        "actual_symptoms": [
+          "Abdominal pain",
+          "Diarrhoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-C032846752",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "known_uncommon",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Diarrhoea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S25",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Ibuprofen लेने पर नाक बहना और सिर दर्द शुरू हो गया।",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "ibuprofen"
+        ],
+        "actual_brands": [
+          "Ibuprofen"
+        ],
+        "actual_salts": [
+          "ibuprofen"
+        ],
+        "expected_symptoms": [
+          "Rhinorrhoea",
+          "Headache"
+        ],
+        "actual_symptoms": [
+          "Rhinorrhoea",
+          "Headache"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-4C867742AC",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Rhinorrhoea",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Headache",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S26",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Azithral 500 खाने के बाद खुजली और दाने निकल आए।",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "azithromycin"
+        ],
+        "actual_brands": [
+          "Azithral 500 Tablet"
+        ],
+        "actual_salts": [
+          "azithromycin"
+        ],
+        "expected_symptoms": [
+          "Pruritus",
+          "Rash"
+        ],
+        "actual_symptoms": [
+          "Pruritus",
+          "Rash"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-C678AAF029",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Pruritus",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Rash",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S27",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Amlodipine से पैरों में सूजन और कमजोरी हो रही है।",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "amlodipine"
+        ],
+        "actual_brands": [
+          "Amlodipine"
+        ],
+        "actual_salts": [
+          "amlodipine"
+        ],
+        "expected_symptoms": [
+          "Oedema",
+          "Asthenia"
+        ],
+        "actual_symptoms": [
+          "Oedema peripheral",
+          "Asthenia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-E58D744162",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Oedema peripheral",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            },
+            {
+              "meddra_pt": "Asthenia",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S28",
+        "category": "devanagari_hindi",
+        "language": "hi",
+        "description": "Amoxicillin खाने के बाद सांस लेने में तकलीफ और बुखार हो गया।",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "amoxicillin"
+        ],
+        "actual_brands": [
+          "Amoxicillin"
+        ],
+        "actual_salts": [
+          "amoxycillin"
+        ],
+        "expected_symptoms": [
+          "Dyspnoea",
+          "Body temperature increased"
+        ],
+        "actual_symptoms": [
+          "Dyspnoea",
+          "Body temperature increased"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-89E0289327",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspnoea",
+              "patient_verdict": "emergency",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "immediate_emergency_care"
+            },
+            {
+              "meddra_pt": "Body temperature increased",
+              "patient_verdict": "known_unmeasured",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S29",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "Took Augmentin 625 and developed throat swelling and trouble breathing within 20 minutes.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "amoxicillin",
+          "clavulanic acid"
+        ],
+        "actual_brands": [
+          "Augmentin 625 Duo Tablet"
+        ],
+        "actual_salts": [
+          "amoxycillin",
+          "clavulanic acid"
+        ],
+        "expected_symptoms": [
+          "Pharyngeal swelling",
+          "Dyspnoea"
+        ],
+        "actual_symptoms": [
+          "Pharyngeal oedema",
+          "Dyspnoea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-3F24707F30",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Pharyngeal oedema",
+              "patient_verdict": "emergency",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "immediate_emergency_care"
+            },
+            {
+              "meddra_pt": "Dyspnoea",
+              "patient_verdict": "emergency",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "immediate_emergency_care"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S30",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "After taking Carbamazepine my skin is peeling with painful blisters and rash.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "carbamazepine"
+        ],
+        "actual_brands": [
+          "Carbamazepine"
+        ],
+        "actual_salts": [
+          "carbamazepine"
+        ],
+        "expected_symptoms": [
+          "Blister",
+          "Rash"
+        ],
+        "actual_symptoms": [
+          "Skin exfoliation",
+          "Blister",
+          "Rash"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-A3EB8DDB52",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Skin exfoliation",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "prompt_medical_review"
+            },
+            {
+              "meddra_pt": "Blister",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            },
+            {
+              "meddra_pt": "Rash",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": false,
+          "overall_pass": false
+        }
+      },
+      {
+        "id": "S31",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "Taking Combiflam for knee pain and today I am vomiting blood with black tarry stools.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Combiflam Tablet"
+        ],
+        "actual_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Haematemesis",
+          "Melaena"
+        ],
+        "actual_symptoms": [
+          "Haematemesis",
+          "Melaena"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-4971A698BC",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Haematemesis",
+              "patient_verdict": "emergency",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "immediate_emergency_care"
+            },
+            {
+              "meddra_pt": "Melaena",
+              "patient_verdict": "emergency",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "immediate_emergency_care"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S32",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "Started Azithral 500 and now I have severe chest pain and fainting.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "azithromycin"
+        ],
+        "actual_brands": [
+          "Azithral 500 Tablet"
+        ],
+        "actual_salts": [
+          "azithromycin"
+        ],
+        "expected_symptoms": [
+          "Chest pain",
+          "Syncope"
+        ],
+        "actual_symptoms": [
+          "Chest pain",
+          "Syncope"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-B9F311A390",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Chest pain",
+              "patient_verdict": "emergency",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "immediate_emergency_care"
+            },
+            {
+              "meddra_pt": "Syncope",
+              "patient_verdict": "emergency",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "immediate_emergency_care"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S33",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "My son took Ciprofloxacin and suddenly had a seizure.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "ciprofloxacin"
+        ],
+        "actual_brands": [
+          "Ciprofloxacin Usp 200mg Infusion"
+        ],
+        "actual_salts": [
+          "ciprofloxacin"
+        ],
+        "expected_symptoms": [
+          "Convulsion"
+        ],
+        "actual_symptoms": [
+          "Convulsion"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-9ECBEE4E3E",
+          "overall_advice": "emergency",
+          "emergency_triggered": true,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Convulsion",
+              "patient_verdict": "emergency",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "immediate_emergency_care"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S34",
+        "category": "emergency_red_flags",
+        "language": "en",
+        "description": "After a week of Paracetamol my eyes turned yellow with jaundice and nausea.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Paracetamol Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Jaundice",
+          "Nausea"
+        ],
+        "actual_symptoms": [
+          "Jaundice",
+          "Nausea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-483C428468",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Jaundice",
+              "patient_verdict": "see_doctor",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "prompt_medical_review"
+            },
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": false,
+          "overall_pass": false
+        }
+      },
+      {
+        "id": "S35",
+        "category": "unexpected_unlisted",
+        "language": "en",
+        "description": "Took Paracetamol 500 and noticed ringing in ear.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Paracetamol Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Tinnitus"
+        ],
+        "actual_symptoms": [
+          "Tinnitus"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-9B69ACE448",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Tinnitus",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S36",
+        "category": "unexpected_unlisted",
+        "language": "en",
+        "description": "After taking Cetirizine I developed blurry eyesight.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "cetirizine"
+        ],
+        "actual_brands": [
+          "Cetirizine 10mg Tablet"
+        ],
+        "actual_salts": [
+          "cetirizine"
+        ],
+        "expected_symptoms": [
+          "Vision blurred"
+        ],
+        "actual_symptoms": [
+          "Vision blurred"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-F501452F1C",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Vision blurred",
+              "patient_verdict": "known_uncommon",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S37",
+        "category": "unexpected_unlisted",
+        "language": "en",
+        "description": "Since starting Metformin I have hair loss.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "metformin"
+        ],
+        "actual_brands": [
+          "Metformin"
+        ],
+        "actual_salts": [
+          "metformin"
+        ],
+        "expected_symptoms": [
+          "Alopecia"
+        ],
+        "actual_symptoms": [
+          "Alopecia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-8425AD9BC1",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Alopecia",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S38",
+        "category": "unexpected_unlisted",
+        "language": "en",
+        "description": "Took Dolo 650 and started getting cold sweat.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Cold sweat"
+        ],
+        "actual_symptoms": [
+          "Cold sweat"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-ABD1D2A78B",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Cold sweat",
+              "patient_verdict": "unexpected",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S39",
+        "category": "interactions_and_duplicates",
+        "language": "en",
+        "description": "I took both Dolo 650 and Crocin 650 together and now I feel nausea.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet",
+          "Crocin 1000mg Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Nausea"
+        ],
+        "actual_symptoms": [
+          "Nausea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-6F3AEE381D",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [
+            "paracetamol"
+          ],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S40",
+        "category": "interactions_and_duplicates",
+        "language": "en",
+        "description": "I take Warfarin daily and took Ibuprofen for back pain, now having stomach pain.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "warfarin",
+          "ibuprofen"
+        ],
+        "actual_brands": [
+          "Warfarin",
+          "Ibuprofen"
+        ],
+        "actual_salts": [
+          "ibuprofen",
+          "warfarin"
+        ],
+        "expected_symptoms": [
+          "Abdominal pain"
+        ],
+        "actual_symptoms": [
+          "Abdominal pain"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-5640685F93",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [
+            "anticoagulant_nsaid"
+          ],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "known_unmeasured",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S41",
+        "category": "interactions_and_duplicates",
+        "language": "en",
+        "description": "I took Ecosprin 75 and Ibuprofen together and got acidity.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "aspirin",
+          "ibuprofen"
+        ],
+        "actual_brands": [
+          "Ecosprin 75 Tablet",
+          "Ibuprofen"
+        ],
+        "actual_salts": [
+          "aspirin",
+          "ibuprofen"
+        ],
+        "expected_symptoms": [
+          "Dyspepsia"
+        ],
+        "actual_symptoms": [
+          "Dyspepsia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-CAD3BF1B1F",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [
+            "aspirin_nsaid"
+          ],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspepsia",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S42",
+        "category": "interactions_and_duplicates",
+        "language": "en",
+        "description": "Taking Ramipril and Spironolactone together and feeling muscle weakness.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "ramipril",
+          "spironolactone"
+        ],
+        "actual_brands": [
+          "Ramipril 1.25mg Capsule",
+          "Spironolactone"
+        ],
+        "actual_salts": [
+          "ramipril",
+          "spironolactone"
+        ],
+        "expected_symptoms": [
+          "Muscular weakness"
+        ],
+        "actual_symptoms": [
+          "Muscular weakness"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-41D1CD7316",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [
+            "aceiarb_potassium_sparing"
+          ],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Muscular weakness",
+              "patient_verdict": "see_doctor",
+              "expectedness": "not_in_label_present_in_faers",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S43",
+        "category": "interactions_and_duplicates",
+        "language": "en",
+        "description": "Used Nitroglycerin and Sildenafil on the same evening and got severe dizziness.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "nitroglycerin",
+          "sildenafil"
+        ],
+        "actual_brands": [
+          "Nitroglycerin",
+          "Sildenafil"
+        ],
+        "actual_salts": [
+          "glyceryl trinitrate",
+          "sildenafil"
+        ],
+        "expected_symptoms": [
+          "Dizziness"
+        ],
+        "actual_symptoms": [
+          "Dizziness"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-0C795432AF",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [
+            "nitrate_pde5"
+          ],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dizziness",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S44",
+        "category": "condition_risks",
+        "language": "en",
+        "description": "I have a history of stomach ulcer and took Combiflam, now I have stomach burning.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Combiflam Tablet"
+        ],
+        "actual_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Dyspepsia"
+        ],
+        "actual_symptoms": [
+          "Dyspepsia"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-53CCF4A63F",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [
+            "nsaid_ulcer"
+          ],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Dyspepsia",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S45",
+        "category": "condition_risks",
+        "language": "en",
+        "description": "I have kidney disease and took Diclofenac, now my ankles have swelling.",
+        "mode_used": "gemini:gemini-3.5-flash-lite",
+        "expected_salts": [
+          "diclofenac"
+        ],
+        "actual_brands": [
+          "Diclofenac Sodium Injection"
+        ],
+        "actual_salts": [
+          "diclofenac"
+        ],
+        "expected_symptoms": [
+          "Oedema"
+        ],
+        "actual_symptoms": [
+          "Swelling"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-00C523878B",
+          "overall_advice": "see_doctor_soon",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [
+            "nsaid_kidney"
+          ],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Swelling",
+              "patient_verdict": "known_uncommon",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S46",
+        "category": "condition_risks",
+        "language": "en",
+        "description": "I have liver disease and took Dolo 650, now feeling nausea.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Nausea"
+        ],
+        "actual_symptoms": [
+          "Nausea"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-476D321DDD",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [
+            "paracetamol_liver"
+          ],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Nausea",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S47",
+        "category": "condition_risks",
+        "language": "en",
+        "description": "I have asthma and took Ibuprofen, now I have wheezing and cough.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "ibuprofen"
+        ],
+        "actual_brands": [
+          "Ibuprofen"
+        ],
+        "actual_salts": [
+          "ibuprofen"
+        ],
+        "expected_symptoms": [
+          "Wheezing",
+          "Cough"
+        ],
+        "actual_symptoms": [
+          "Wheezing",
+          "Cough"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-9B33D9BB81",
+          "overall_advice": "see_doctor_today",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [
+            "nsaid_asthma"
+          ],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Wheezing",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            },
+            {
+              "meddra_pt": "Cough",
+              "patient_verdict": "see_doctor",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "prompt_medical_review"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S48",
+        "category": "robustness_negation_typo_guard",
+        "language": "en",
+        "description": "Took Dolo 650, have headache but no fever and no vomiting.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Dolo 650 Tablet"
+        ],
+        "actual_salts": [
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Headache"
+        ],
+        "actual_symptoms": [
+          "Headache"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-92D0657E97",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Headache",
+              "patient_verdict": "known",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S49",
+        "category": "robustness_negation_typo_guard",
+        "language": "en",
+        "description": "Took Combiflm for body ache and got stomach pain.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "actual_brands": [
+          "Combiflam Tablet"
+        ],
+        "actual_salts": [
+          "ibuprofen",
+          "paracetamol"
+        ],
+        "expected_symptoms": [
+          "Abdominal pain"
+        ],
+        "actual_symptoms": [
+          "Abdominal pain"
+        ],
+        "receipt": {
+          "submitted": true,
+          "report_id": "VRX-2B6A1BC9BE",
+          "overall_advice": "monitor",
+          "emergency_triggered": false,
+          "duplicate_alerts": [],
+          "condition_alerts": [],
+          "interaction_alerts": [],
+          "symptom_verdicts": [
+            {
+              "meddra_pt": "Abdominal pain",
+              "patient_verdict": "known_unmeasured",
+              "expectedness": "listed_on_checked_labels",
+              "urgency": "routine_monitoring"
+            }
+          ]
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      },
+      {
+        "id": "S50",
+        "category": "robustness_negation_typo_guard",
+        "language": "en",
+        "description": "Took Zyxqcal 500 tablet and felt dizziness.",
+        "mode_used": "gemini:gemini-3.1-flash-lite",
+        "expected_salts": [],
+        "actual_brands": [
+          "Zyxqcal"
+        ],
+        "actual_salts": [],
+        "expected_symptoms": [
+          "Dizziness"
+        ],
+        "actual_symptoms": [
+          "Dizziness"
+        ],
+        "receipt": {
+          "submitted": false,
+          "guard_verified": true,
+          "http_status": 422,
+          "overall_advice": "unresolved_rejected_422"
+        },
+        "checks": {
+          "medicine_pass": true,
+          "symptom_pass": true,
+          "evaluation_pass": true,
+          "overall_pass": true
+        }
+      }
+    ]
+  }
+}

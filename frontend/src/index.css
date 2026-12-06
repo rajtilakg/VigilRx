@@ -1,0 +1,234 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #F7F8F9;
+    --bg-surface: #FFFFFF;
+    --border-hairline: #E2E8F0;
+    --text-primary: #0F172A;
+    --text-secondary: #334155;
+    --accent-teal: #0F766E;
+    --accent-teal-soft: #CCFBF1;
+  }
+
+  html {
+    font-size: 14.5px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      font-size: 17px;
+    }
+  }
+
+  body {
+    font-family: 'Noto Sans', 'Noto Sans Devanagari', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    line-height: 1.6;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Noto Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    color: var(--text-primary);
+  }
+
+  /* Visible keyboard focus everywhere */
+  :focus-visible {
+    outline: 3px solid #0F766E;
+    outline-offset: 2px;
+  }
+
+  .font-mono-num {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* VigilRx animated launch splash */
+@keyframes vrx-emblem-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.82) translateY(8px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.03) translateY(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes vrx-ring-pulse {
+  0% {
+    opacity: 0;
+    transform: scale(0.78);
+  }
+  30% {
+    opacity: 0.45;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.55);
+  }
+}
+
+@keyframes vrx-sheen {
+  0% {
+    transform: translateX(-160%) skewX(-22deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(240%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+@keyframes vrx-glint {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.35) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1) rotate(45deg);
+  }
+}
+
+@keyframes vrx-wordmark-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+    letter-spacing: 0.08em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: -0.015em;
+  }
+}
+
+@keyframes vrx-sub-in {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes vrx-fade-only {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.vrx-emblem-anim {
+  animation: vrx-emblem-in 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+  will-change: transform, opacity;
+}
+
+.vrx-ring-1 {
+  animation: vrx-ring-pulse 1.3s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both;
+  will-change: transform, opacity;
+}
+
+.vrx-ring-2 {
+  animation: vrx-ring-pulse 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both;
+  will-change: transform, opacity;
+}
+
+.vrx-sheen-bar {
+  animation: vrx-sheen 0.85s cubic-bezier(0.4, 0, 0.2, 1) 0.5s both;
+  will-change: transform, opacity;
+}
+
+.vrx-glint-star {
+  animation: vrx-glint 0.72s cubic-bezier(0.4, 0, 0.2, 1) 0.86s both;
+  will-change: transform, opacity;
+}
+
+.vrx-wordmark-anim {
+  animation: vrx-wordmark-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.34s both;
+  will-change: transform, opacity;
+}
+
+.vrx-sub-anim {
+  animation: vrx-sub-in 0.52s cubic-bezier(0.22, 1, 0.36, 1) 0.56s both;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vrx-emblem-anim,
+  .vrx-wordmark-anim,
+  .vrx-sub-anim {
+    animation: vrx-fade-only 0.15s ease-out both;
+    will-change: opacity;
+  }
+  .vrx-ring-1,
+  .vrx-ring-2,
+  .vrx-sheen-bar,
+  .vrx-glint-star {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+@media print {
+  html {
+    font-size: 11pt;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-card {
+    border: 1px solid #CBD5E1 !important;
+    box-shadow: none !important;
+  }
+}
+
+/* "Print list for doctor" (My medicines): a one-page sheet that exists only on paper. */
+.print-sheet {
+  display: none;
+}
+@media print {
+  body.printing-medlist .medlist-screen {
+    display: none !important;
+  }
+  body.printing-medlist .print-sheet {
+    display: block;
+  }
+  body.printing-medlist main {
+    padding: 0 !important;
+  }
+  @page {
+    margin: 12mm;
+  }
+}

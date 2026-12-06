@@ -29,7 +29,7 @@ An editable Mermaid source version is also available at [docs/architecture.mmd](
 - **Four ways to describe a problem:**
   - Free text in English, Hinglish, or Devanagari Hindi
   - Voice recording (transcribed in memory only, never saved)
-  - Medicine strip photo scanner (live camera / webcam or gallery upload)
+  - Medicine strip photo scanner (live camera / webcam or gallery upload — sample real Indian strips are included in [test_images/](test_images/) so reviewers can try OCR immediately)
   - Structured lists (100% local, zero AI calls)
 - **Grounded Indian medicine & symptom mapping:**
   - Resolves 253,980+ Indian brand names plus curated OTC/supplement brands (e.g. Shelcal 500, Limcee, Becosules, Digene) to standardized INN/USAN active ingredients with stem-guarded typo recovery
@@ -156,6 +156,9 @@ The debug APK is written to `frontend/android/app/build/outputs/apk/debug/app-de
 ├── Dockerfile                          # Multi-stage Node 22 + Python 3.11 production build
 ├── render.yaml                         # Render deployment blueprint
 ├── EVALUATION_50_REPORT.md             # Full 50-scenario reproducible evaluation report
+├── test_images/                        # Sample real Indian medicine strip photos for trying Strip OCR
+│   ├── glisen_sm_2_strip.jpg           # Multi-salt FDC (Glimepiride + Sitagliptin + Metformin)
+│   └── parasafe_500_strip.jpg          # Paracetamol 500 mg strip
 ├── docs/
 │   ├── architecture.png                # High-resolution architecture & tech stack diagram
 │   └── architecture.mmd                # Mermaid source for the architecture diagram

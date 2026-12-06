@@ -3,9 +3,10 @@ import { ChevronRight, Info, Plus, Siren, Trash2 } from 'lucide-react'
 import { api, DemoDataStatus, ObservatoryResponse, SignalRecord } from '../lib/api'
 import { SignalDossierDrawer } from '../components/SignalDossierDrawer'
 import { SignalForestPlot } from '../components/SignalForestPlot'
+import { RankedSignalsTable } from '../components/RankedSignalsTable'
 import { AgeTrendChart, GeoTrendChart } from '../components/TrendCharts'
 import { plainSymptom } from '../lib/plainLanguage'
-import { PRIORITY_TEXT, howMuchMoreOften, labelStatus } from '../lib/signalWords'
+import { PRIORITY_TEXT, howMuchMoreOften, inlineSalt, labelStatus } from '../lib/signalWords'
 
 const card = 'rounded-2xl border border-slate-200 bg-white p-6 sm:p-8'
 const selectCls =
@@ -58,7 +59,7 @@ const SignalRow: React.FC<{ s: SignalRecord; onOpen: () => void }> = ({ s, onOpe
       >
         <div className="min-w-0 flex-1 space-y-1.5">
           <div className="text-lg font-semibold text-slate-900">
-            {plainSymptom(s.meddra_pt)} <span className="font-normal text-slate-700">with {s.display_salt.toLowerCase()}</span>
+            {plainSymptom(s.meddra_pt)} <span className="font-normal text-slate-700">with {inlineSalt(s.display_salt)}</span>
           </div>
           <div className="flex flex-wrap items-center gap-2">
             <span className={`rounded-full px-3 py-0.5 font-medium ${p.cls}`}>{p.label}</span>
@@ -418,7 +419,7 @@ export const ObservatoryPage: React.FC = () => {
                     <div className="font-semibold text-slate-900">
                       {plainSymptom(c.meddra_pt)}{' '}
                       <span className="font-normal text-slate-700">
-                        with {c.salt_a.toLowerCase()} and {c.salt_b.toLowerCase()}
+                        with {inlineSalt(c.salt_a)} and {inlineSalt(c.salt_b)}
                       </span>
                     </div>
                     <div className="text-slate-700">{c.co_report_count} reports</div>
@@ -439,34 +440,7 @@ export const ObservatoryPage: React.FC = () => {
               </div>
               <div className="space-y-2">
                 <h3 className="font-semibold text-slate-900">Ranked signals</h3>
-                <div className="overflow-x-auto">
-                  <table className="w-full text-left">
-                    <thead className="border-b border-slate-300 text-slate-600">
-                      <tr>
-                        <th className="py-2 pr-4 font-medium">Ingredient · PT</th>
-                        <th className="py-2 pr-4 font-medium">a</th>
-                        <th className="py-2 pr-4 font-medium">PRR (95% CI)</th>
-                        <th className="py-2 pr-4 font-medium">IC₀₂₅</th>
-                        <th className="py-2 font-medium">Reference</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {data.signals.map((s) => (
-                        <tr key={s.signal_id} className="border-b border-slate-100 align-top">
-                          <td className="py-2 pr-4 text-slate-900">
-                            {s.display_salt} · {s.meddra_pt}
-                          </td>
-                          <td className="py-2 pr-4 tabular-nums">{s.report_count}</td>
-                          <td className="py-2 pr-4 tabular-nums">
-                            {s.prr} ({s.prr_ci_lower}–{s.prr_ci_upper})
-                          </td>
-                          <td className="py-2 pr-4 tabular-nums">{s.ic_025}</td>
-                          <td className="py-2 text-slate-700">{s.expectedness_status}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
+                <RankedSignalsTable signals={data.signals} onSelectSignal={setSelectedSignal} />
                 <p className="text-slate-600">{data.counting_rule}</p>
                 <p className="text-slate-600">{data.cohort_banner}</p>
                 <p className="text-slate-600">

@@ -2,7 +2,7 @@ import React, { useEffect } from 'react'
 import { Printer, X } from 'lucide-react'
 import { SignalRecord } from '../lib/api'
 import { plainSymptom } from '../lib/plainLanguage'
-import { PRIORITY_TEXT, howMuchMoreOften, labelStatus } from '../lib/signalWords'
+import { PRIORITY_TEXT, howMuchMoreOften, inlineSalt, labelStatus } from '../lib/signalWords'
 
 interface SignalDossierDrawerProps {
   signal: SignalRecord | null
@@ -26,7 +26,7 @@ export const SignalDossierDrawer: React.FC<SignalDossierDrawerProps> = ({ signal
 
   if (!signal) return null
   const plain = plainSymptom(signal.meddra_pt)
-  const salt = signal.display_salt.toLowerCase()
+  const salt = inlineSalt(signal.display_salt)
   const priority = PRIORITY_TEXT[signal.triage_priority]
   const status = labelStatus(signal.expectedness_status)
   const serious =

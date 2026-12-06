@@ -49,3 +49,11 @@ export function howMuchMoreOften(prr: number): string {
   if (prr >= 1.95) return `about ${Math.round(prr)} times as often as`
   return 'a little more often than'
 }
+
+/** Medicine name for use mid-sentence: lowercase the words, but keep codes such as "Lot #SIM-26G" as written. */
+export function inlineSalt(name: string): string {
+  return name
+    .split(/(\s+)/)
+    .map((w) => (/[\d#]/.test(w) ? w : w.toLowerCase()))
+    .join('')
+}

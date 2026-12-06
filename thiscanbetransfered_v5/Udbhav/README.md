@@ -1,6 +1,6 @@
 # VigilRx — Multi-Source Pharmacovigilance & ADR Signal Platform
 
-Built for **Udbhav 2026 (Healthcare — PS2)**.
+Built for **Udbhav 2026 (Healthcare — PS2)**. Demo script and stage checklist: [DEMO_GUIDE.md](DEMO_GUIDE.md).
 
 ## Key Capabilities
 - **Indian Brand → Global Chemical Identity Backbone:** Indexes `253,973` rows from `A_Z_medicines_dataset_of_India.csv` via SQLite FTS5 with prefix-priority ranking, fixed-dose combination (FDC) splitting, curated legacy Indian OTC supplements (*Incidal*, *Disprin*, *Saridon*, *Meftal-Spas*), extensible **BAN/INN ↔ USAN** mapping (`Paracetamol ↔ Acetaminophen`, `Cefalexin ↔ Cephalexin`, `Dicycloverine ↔ Dicyclomine`), mineral-salt compound preservation, and cached **NIH RxNorm** fallback.

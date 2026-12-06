@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 import time
 import uuid
 from collections import defaultdict, deque
@@ -149,6 +150,20 @@ def _resolve_with_ai_hint(name: str, ingredients: list[str]) -> DrugIdentityResu
     return alt.model_copy(update={"query": name, "needs_confirmation": True})
 
 
+def _name_with_strength(name: str, dose_text: object) -> str:
+    """The AI often splits "Augmentin 625" into name "Augmentin" + dose "625". Many Indian brand
+    names carry the strength (Dolo 650, Augmentin 625 Duo), so try the joined name, but keep it only
+    when it is an exact catalogue match; otherwise the name as given is used."""
+    dose = re.sub(r"\s*(mg|mcg|g|ml)\b", "", str(dose_text or ""), flags=re.I).strip()
+    if not re.fullmatch(r"\d+(\.\d+)?", dose) or re.search(rf"\b{re.escape(dose)}\b", name):
+        return name
+    joined = f"{name} {dose}"
+    res = resolve_drug_identity(joined, allow_rxnorm=False)
+    if res.identity_confidence == "exact_catalogue" and res.salts and not res.needs_confirmation:
+        return joined
+    return name
+
+
 def _build_extraction_response(
     raw_text_for_emergency: str, extracted: dict, is_audio: bool = False
 ) -> ExtractionResponse:
@@ -161,6 +176,7 @@ def _build_extraction_response(
         nm = str(m.get("brand_or_name") or "").strip()
         if not nm:
             continue
+        nm = _name_with_strength(nm, m.get("dose_text"))
         extracted_meds.append(
             ExtractedMedicineInput(
                 brand_or_name=nm, dose_text=m.get("dose_text"), role=m.get("role"), taken_for=m.get("taken_for")

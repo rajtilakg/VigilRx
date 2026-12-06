@@ -1131,3 +1131,18 @@ def test_offline_reader_finds_short_terms_once_and_places() -> None:
 def test_place_in_free_text(text: str, expected: tuple) -> None:
     from app.core.places import find_place_in_text
     assert find_place_in_text(text) == expected
+
+
+def test_ai_split_strength_is_rejoined_only_on_exact_match() -> None:
+    """Gemini returns "Augmentin" + dose "625"; the joined name must find Augmentin 625 Duo, not 375."""
+    _real_knowledge_db_or_skip()
+    from app.routers.intake import _name_with_strength
+
+    assert _name_with_strength("Augmentin", "625") == "Augmentin 625"
+    assert _name_with_strength("Augmentin", "625mg") == "Augmentin 625"
+    assert resolve_drug_identity("Augmentin 625").resolved_brand.startswith("Augmentin 625")
+    # Strength already in the name, no dose, a combination dose or no exact product: unchanged.
+    assert _name_with_strength("Dolo 650", "650") == "Dolo 650"
+    assert _name_with_strength("Augmentin", None) == "Augmentin"
+    assert _name_with_strength("Combiflam", "400mg + 325mg") == "Combiflam"
+    assert _name_with_strength("Augmentin", "999") == "Augmentin"
